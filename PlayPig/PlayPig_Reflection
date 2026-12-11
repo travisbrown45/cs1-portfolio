@@ -1,0 +1,27 @@
+# Project Reflection
+
+## Project Name
+PlayPig.py
+
+## Why I Chose This Project
+I chose this project because it was my favorite program of the entire semester and also the most tedious.
+
+## What I learned
+I learned how to use the random module, how to create functions, how to use break, and how to use functions inside of other functions.
+
+## Hardest Part
+The hardest part of this program was trying to figure out where mistakes were because the program was so large that finding issues was very difficult.
+
+## What I Would Improve
+I would make sure the game required 2 players to run and ensure that games where none of the players reach 100 don't result in wins.
+
+## Skills Demonstrated
+-Importing the random module
+-Creating functions
+-Using if, elif, and else
+-Using arithmetic
+-Making lists
+-Using for loops
+-Using f strings
+-Using .index()
+-Using range()
