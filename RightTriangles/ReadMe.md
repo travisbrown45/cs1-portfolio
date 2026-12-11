@@ -1,23 +1,22 @@
 # Right Triangles
 
 ## Description
-This program asks the user for an error tolerance. Then the program prints pi approximation using the infinite sum up until that error tolerance is reached.
+This program asks the user for 3 integers and determines if they could be the sides of a right triangle.
 
 
 ## Skills Practiced
--Using while loops
--Using floats
+-Using if, elif, and else statements.
+-Using integers
 -Using input from the user
 -Using long arithmetic (parenthesis, exponents, etc.)
 
 ## What I learned
--I learned how to properly use parenthesis when doing long arithmetic.
--I learned how to use a while loop. 
--I learned how to add proper spacing when making tables.
+-I learned how to properly use exponents in coding.
+-I learned how to use if, elif, and else statements. 
 
 ## Future Improvements
--Adding more comments.
--Greeting the user at the beginning of the program.
+-Making a loop so the user can repeatedly put inputs into the program.
+-Make it so it explains to the user why certain sides could not make a right triangle.
 
 ## Author
 Created by Travis Brown as part of my computer science 1 coursework.
