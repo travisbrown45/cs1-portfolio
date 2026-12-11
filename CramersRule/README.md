@@ -1,23 +1,23 @@
 # Cramers Rule
 
 ## Description
-This program asks the user for an error tolerance. Then the program prints pi approximation using the infinite sum up until that error tolerance is reached.
+This program takes a 3x3 array and returns the determinant of that array, then uses Cramer's Rule to find the solution (assuming there is one).
 
 
 ## Skills Practiced
--Using while loops
--Using floats
--Using input from the user
--Using long arithmetic (parenthesis, exponents, etc.)
+-Using 2 dimensional lists
+-Using lists
+-Using the .split function
+-Using f strings
+-Creating functions
 
 ## What I learned
--I learned how to properly use parenthesis when doing long arithmetic.
--I learned how to use a while loop. 
--I learned how to add proper spacing when making tables.
+-I learned how to properly use 2 dimensional lists.
+-I learned how to use the .split function.
 
 ## Future Improvements
--Adding more comments.
--Greeting the user at the beginning of the program.
+-Use loops to allow the user to input as many equations as they want.
+-Use : .xf to round the answers so that the solutions aren't excessively long.
 
 ## Author
 Created by Travis Brown as part of my computer science 1 coursework.
